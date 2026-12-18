@@ -8,13 +8,23 @@ I studied physics at Siena College and earned my M.S. in Computer Engineering at
 
 ## Featured projects
 
+### [Powerlifting Analytics](https://github.com/Hunter-Agnew/Powerlifting-Analytics)
+
+**What would it take to win a 60-person meet?**
+
+As a competitive powerlifter, I wanted to know how much the answer depends on who shows up. I built an offline dashboard that compares lifters, calculates strength percentiles and replays historical meets. Enter your projected lifts to see your chances of winning your weight class or earning Best Lifter by DOTS.
+
+I tested the simulator on 2025 results using fields from 2022–2024. Across 17,241 class entries, the model’s 90% target beat the strongest remaining rival **90.1% of the time**.
+
+[Download the dashboard](https://github.com/Hunter-Agnew/Powerlifting-Analytics/raw/refs/heads/main/index.html) · [See the simulator](https://github.com/Hunter-Agnew/Powerlifting-Analytics#meet-simulator) · [Review the backtest](https://github.com/Hunter-Agnew/Powerlifting-Analytics/blob/main/methods.md#meet-simulator-and-2025-backtest)
+
 ### [SAT Runtime Predictor](https://github.com/Hunter-Agnew/SAT-Runtime-Predictor)
 
 **Can you estimate how long a solver will take before it starts?**
 
 I timed MiniSat on 840 synthetic formulas and held out two problem sizes. A random forest predicted 45% of the 280 held-out runtimes within a factor of two, compared with 23% for a constant median. The largest errors showed how much variation remains between problems with the same dimensions.
 
-[See the timing heatmap](https://github.com/Hunter-Agnew/SAT-Runtime-Predictor#sat-runtime-predictor) · [Inspect the evaluation](https://github.com/Hunter-Agnew/SAT-Runtime-Predictor/blob/main/satbench/evaluate.py) · [Review the timeout test](https://github.com/Hunter-Agnew/SAT-Runtime-Predictor/blob/main/tests/test_measure.py)
+[See the timing heatmap](https://github.com/Hunter-Agnew/SAT-Runtime-Predictor/blob/main/results/runtime.svg) · [Inspect the evaluation](https://github.com/Hunter-Agnew/SAT-Runtime-Predictor/blob/main/satbench/evaluate.py) · [Review the timeout test](https://github.com/Hunter-Agnew/SAT-Runtime-Predictor/blob/main/tests/test_measure.py)
 
 ### [ChatESP](https://github.com/Hunter-Agnew/ChatESP)
 
@@ -34,6 +44,7 @@ One revealing failure came from asking about the *delay for a single operation*.
 | --- | --- |
 | Enterprise automation | UiPath, Power Automate, ServiceNow, Python |
 | Data quality and reporting | SQL, Oracle, Power BI, reconciliation and exception reporting |
+| Statistical analysis | pandas, NumPy, regression, simulation and backtesting |
 | Machine learning | PyTorch, Hugging Face Transformers, QLoRA, model evaluation |
 
 Outside engineering, I compete in powerlifting and founded Columbia University Barbell.
