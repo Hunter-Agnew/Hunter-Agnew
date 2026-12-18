@@ -6,17 +6,27 @@ I build enterprise automations and the tools that check their work. I use Python
 
 I studied physics at Siena College and earned my M.S. in Computer Engineering at Columbia University. I’m especially interested in how to test a system when a convincing answer or a successful run can still be wrong.
 
-## Featured project · [ChatESP](https://github.com/Hunter-Agnew/ChatESP---Columbia-)
+## Featured projects
+
+### [SAT Runtime Predictor](https://github.com/Hunter-Agnew/SAT-Runtime-Predictor)
+
+**Can you estimate how long a solver will take before it starts?**
+
+I timed MiniSat on 840 synthetic formulas and held out two problem sizes. A random forest predicted 45% of the 280 held-out runtimes within a factor of two, compared with 23% for a constant median. The largest errors showed how much variation remains between problems with the same dimensions.
+
+[See the timing heatmap](https://github.com/Hunter-Agnew/SAT-Runtime-Predictor#sat-runtime-predictor) · [Inspect the evaluation](https://github.com/Hunter-Agnew/SAT-Runtime-Predictor/blob/main/satbench/evaluate.py) · [Review the timeout test](https://github.com/Hunter-Agnew/SAT-Runtime-Predictor/blob/main/tests/test_measure.py)
+
+### [ChatESP](https://github.com/Hunter-Agnew/ChatESP)
 
 **Can a small language model help engineers learn a system-on-chip platform?**
 
 For my graduate project at Columbia, I fine-tuned Llama 3.2 3B Instruct on 5,346 synthetic examples. I later added a retrieval baseline and a repeatable benchmark so anyone can explore the problem without a GPU.
 
-[![Two paths for one engineering question. BM25 retrieves a stored answer and Llama generates answers with and without an adapter.](https://raw.githubusercontent.com/Hunter-Agnew/ChatESP---Columbia-/main/docs/answer-paths.svg)](https://github.com/Hunter-Agnew/ChatESP---Columbia-)
+[![Two paths for one engineering question. BM25 retrieves a stored answer and Llama generates answers with and without an adapter.](https://raw.githubusercontent.com/Hunter-Agnew/ChatESP/main/docs/answer-paths.svg)](https://github.com/Hunter-Agnew/ChatESP)
 
 One revealing failure came from asking about the *delay for a single operation*. The search engine missed the relevant answer until the question used the word *latency*. That example is part of the public test set.
 
-[Try the demo](https://github.com/Hunter-Agnew/ChatESP---Columbia-#try-a-question-in-30-seconds) · [Read the results](https://github.com/Hunter-Agnew/ChatESP---Columbia-/blob/main/docs/results.md) · [Inspect the training code](https://github.com/Hunter-Agnew/ChatESP---Columbia-/blob/main/chatesp/models.py)
+[Try the demo](https://github.com/Hunter-Agnew/ChatESP#try-a-question-in-30-seconds) · [Read the results](https://github.com/Hunter-Agnew/ChatESP/blob/main/docs/results.md) · [Inspect the training code](https://github.com/Hunter-Agnew/ChatESP/blob/main/chatesp/models.py)
 
 ## What I work with
 
