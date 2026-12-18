@@ -14,7 +14,9 @@ I studied physics at Siena College and earned my M.S. in Computer Engineering at
 
 I built a screening tool that lets you change growth and discount rates, compare a valuation with the seller’s asking price and inspect the cash flows behind it. The offline demo runs **5,000 simulations** on each of eight fictional companies as you explore them.
 
-The React and TypeScript dashboard pairs with a Python API for storing and searching deals. When an analyst uses Claude to extract figures, the app checks a source quote and asks for review before saving. The valuation runs in code so the assumptions are easy to test.
+The demo extracts labeled financial figures in the browser without an API key. On a [100-case synthetic benchmark](https://github.com/Hunter-Agnew/DealLens#local-extraction-benchmark), fuzzy label matching recovered **64 of 70** complete summaries versus **40** with exact matching. It flagged the other six for review and rejected all 30 malformed inputs.
+
+I also [tested S3 version recovery and access settings locally](https://github.com/Hunter-Agnew/DealLens/blob/main/tests/test_storage.py) with boto3 and Moto while blocking outbound connections.
 
 [Download the offline demo](https://github.com/Hunter-Agnew/DealLens/raw/refs/heads/main/DealLens.html) · [View the dashboard](https://github.com/Hunter-Agnew/DealLens/blob/main/docs/dashboard.png) · [Inspect the valuation model](https://github.com/Hunter-Agnew/DealLens/blob/main/web/model.ts)
 
