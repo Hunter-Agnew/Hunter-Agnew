@@ -14,7 +14,9 @@ I studied physics at Siena College and earned my M.S. in Computer Engineering at
 
 I built a screening tool that lets you change growth and discount rates, compare a valuation with the seller’s asking price and inspect the cash flows behind it. The offline demo runs **5,000 simulations** on each of eight fictional companies as you explore them.
 
-The demo extracts labeled financial figures in the browser without an API key. On a [100-case synthetic benchmark](https://github.com/Hunter-Agnew/DealLens#local-extraction-benchmark), fuzzy label matching recovered **64 of 70** complete summaries versus **40** with exact matching. It flagged the other six for review and rejected all 30 malformed inputs.
+I [benchmarked four local language models](https://github.com/Hunter-Agnew/DealLens#qwen-review-and-the-1000-document-benchmark) on 1,000 synthetic summaries. Fuzzy matching extracted **371 of 700** valid records. Adding Qwen 3B raised that to **638**, but it also accepted 18 of 300 invalid records. One recurring mistake was treating operating income as EBITDA.
+
+I built a review step that shows the proposed field alongside the source amount and requires confirmation before import. The offline demo uses saved predictions. The Python app can run Qwen locally.
 
 I also [tested S3 version recovery and access settings locally](https://github.com/Hunter-Agnew/DealLens/blob/main/tests/test_storage.py) with boto3 and Moto while blocking outbound connections.
 
