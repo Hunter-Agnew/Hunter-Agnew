@@ -8,6 +8,16 @@ I studied physics at Siena College and earned my M.S. in Computer Engineering at
 
 ## Featured projects
 
+### [DealLens](https://github.com/Hunter-Agnew/DealLens)
+
+**How much of an acquisition price depends on cash flows five years from now?**
+
+I built a screening tool that lets you change growth and discount rates, compare a valuation with the seller’s asking price and inspect the cash flows behind it. The offline demo runs **5,000 simulations** on each of eight fictional companies as you explore them.
+
+The React and TypeScript dashboard pairs with a Python API for storing and searching deals. When an analyst uses Claude to extract figures, the app checks a source quote and asks for review before saving. The valuation runs in code so the assumptions are easy to test.
+
+[Download the offline demo](https://github.com/Hunter-Agnew/DealLens/raw/refs/heads/main/DealLens.html) · [View the dashboard](https://github.com/Hunter-Agnew/DealLens/blob/main/docs/dashboard.png) · [Inspect the valuation model](https://github.com/Hunter-Agnew/DealLens/blob/main/web/model.ts)
+
 ### [Powerlifting Analytics](https://github.com/Hunter-Agnew/Powerlifting-Analytics)
 
 **What would it take to win a 60-person meet?**
@@ -44,6 +54,7 @@ One revealing failure came from asking about the *delay for a single operation*.
 | --- | --- |
 | Enterprise automation | UiPath, Power Automate, ServiceNow, Python |
 | Data quality and reporting | SQL, Oracle, Power BI, reconciliation and exception reporting |
+| Application development | FastAPI, PostgreSQL, React, TypeScript |
 | Statistical analysis | pandas, NumPy, regression, simulation and backtesting |
 | Machine learning | PyTorch, Hugging Face Transformers, QLoRA, model evaluation |
 
